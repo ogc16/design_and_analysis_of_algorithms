@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guided learning management system for ICS 2301 Design and Analysis of Algorithms. Ten lessons, interactive practice, diagrams and progress tracking.">
+  <title>Design &amp; Analysis of Algorithms — ICS 2301</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f56d9'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EDA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Course navigation">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">DA</div>
+        <div class="brand-text">
+          <span class="brand-code">ICS 2301</span>
+          <span class="brand-name">Design &amp; Analysis<br>of Algorithms</span>
+        </div>
+      </div>
+
+      <nav class="nav" id="sidebar-nav"></nav>
+
+      <div class="sidebar-foot">
+        <div class="progress-block">
+          <div class="progress-meta">
+            <span>Course progress</span>
+            <span id="sidebar-progress-label">0%</span>
+          </div>
+          <div class="progress-track"><div class="progress-fill" id="sidebar-progress-bar"></div></div>
+        </div>
+        <button class="btn btn-ghost btn-theme" id="theme-toggle" type="button" aria-label="Toggle colour theme">
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label">Dark mode</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop" hidden></div>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="breadcrumb" id="breadcrumb">
+          <span>Course</span><span class="crumb-sep">/</span><span class="crumb-current">Overview</span>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-ghost" id="print-btn" type="button" title="Print this lesson">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>
+            <span>Print</span>
+          </button>
+          <a class="btn btn-primary" id="continue-btn" href="#/lesson/1">Continue</a>
+        </div>
+      </header>
+
+      <main class="content" id="main" tabindex="-1"></main>
+
+      <footer class="site-foot">
+        <p>ICS 2301 · Design and Analysis of Algorithms · Guided course built from the JKUAT SODeL lesson notes.</p>
+      </footer>
+    </div>
+  </div>
+
+  <script src="js/diagrams.js"></script>
+  <script src="js/lessons1.js"></script>
+  <script src="js/lessons2.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
