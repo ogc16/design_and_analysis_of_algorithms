@@ -1152,7 +1152,7 @@
           type: "callout",
           variant: "warn",
           title: "Frequently mis-marked",
-          body: "The JKUAT notes contain a typo that says O(n³ + 4n² + 3n) is O(n²). The correct order is O(n³): the cubic term dominates every lower power as n grows."
+          body: "The notes contain a typo that says O(n³ + 4n² + 3n) is O(n²). The correct order is O(n³): the cubic term dominates every lower power as n grows."
         },
         {
           type: "text",

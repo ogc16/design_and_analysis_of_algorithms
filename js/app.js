@@ -604,7 +604,7 @@
     const hours = (totalMinutes() / 60).toFixed(1).replace(/\.0$/, "");
     const main = $("#main");
     main.innerHTML =
-      '<section class="hero"><div class="hero-grid"><div><span class="eyebrow">ICS 2301 \u00b7 JKUAT</span><h1>Design and Analysis of Algorithms</h1><p>Work through ten guided lessons on the ideas behind efficient algorithms: recurrence relations, trees, hashing, complexity, sorting, searching, algorithm design strategies and NP-completeness. Study the diagrams, check your understanding with ten questions per lesson, and track your progress as you go.</p><div class="hero-actions"><a class="btn btn-primary" href="#/lesson/' +
+      '<section class="hero"><div class="hero-grid"><div><span class="eyebrow">ICS 2301</span><h1>Design and Analysis of Algorithms</h1><p>Work through ten guided lessons on the ideas behind efficient algorithms: recurrence relations, trees, hashing, complexity, sorting, searching, algorithm design strategies and NP-completeness. Study the diagrams, check your understanding with ten questions per lesson, and track your progress as you go.</p><div class="hero-actions"><a class="btn btn-primary" href="#/lesson/' +
       next.id +
       '">' +
       (done === 0 ? "Start course" : done === lessons.length ? "Review course" : "Continue learning") +
